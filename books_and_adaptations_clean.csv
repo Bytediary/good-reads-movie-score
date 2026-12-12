@@ -1,0 +1,101 @@
+book_id,title,author,genre,publication_year,page_count,goodreads_rating,ratings_count,has_adaptation,imdb_rating
+1,The Silent Patient,Alex Michaelides,Thriller,2019,336.0,4.18,1850000,True,6.4
+2,Dune,Frank Herbert,Sci-Fi,1965,688.0,4.27,1420000,True,8.0
+3,The Martian,Andy Weir,Sci-Fi,2011,384.0,4.41,1150000,True,8.0
+4,Gone Girl,Gillian Flynn,Thriller,2012,415.0,4.13,2950000,True,8.1
+5,The Hunger Games,Suzanne Collins,YA,2008,374.0,4.34,8600000,True,7.2
+6,Pride and Prejudice,Jane Austen,Classic,1813,279.0,4.29,4200000,True,7.8
+7,The Hobbit,J.R.R. Tolkien,Fantasy,1937,366.0,4.29,3900000,True,7.8
+8,Project Hail Mary,Andy Weir,Sci-Fi,2021,476.0,4.51,680000,False,
+9,Where the Crawdads Sing,Delia Owens,Fiction,2018,384.0,4.39,3100000,True,7.2
+10,The Great Gatsby,F. Scott Fitzgerald,Classic,1925,180.0,3.93,5200000,True,7.2
+11,Atomic Habits,James Clear,Non-Fiction,2018,320.0,4.35,920000,False,
+12,Educated,Tara Westover,Non-Fiction,2018,,4.47,1540000,False,
+13,The Da Vinci Code,Dan Brown,Thriller,2003,489.0,3.91,2350000,True,6.6
+14,Harry Potter and the Sorcerer's Stone,J.K. Rowling,Fantasy,1997,309.0,4.47,9900000,True,7.6
+15,1984,George Orwell,Classic,1949,328.0,4.19,4600000,True,7.1
+16,To Kill a Mockingbird,Harper Lee,Classic,1960,324.0,4.26,6100000,True,8.3
+17,The Fault in Our Stars,John Green,YA,2012,313.0,4.14,5100000,True,7.7
+18,Circe,Madeline Miller,Fantasy,2018,393.0,4.24,1120000,False,
+19,The Midnight Library,Matt Haig,Fiction,2020,304.0,3.99,1950000,False,
+20,Sapiens,Yuval Noah Harari,Non-Fiction,2011,443.0,4.36,1050000,False,
+21,The Girl with the Dragon Tattoo,Stieg Larsson,Thriller,2005,480.0,4.16,3200000,True,7.8
+22,Little Women,Louisa May Alcott,Classic,1868,449.0,4.15,2250000,True,7.8
+23,The Alchemist,Paulo Coelho,,1988,182.0,3.91,3150000,False,
+24,Ender's Game,Orson Scott Card,Sci-Fi,1985,324.0,4.31,1380000,True,6.6
+25,The Shining,Stephen King,Horror,1977,447.0,4.27,1520000,True,8.4
+26,It,Stephen King,Horror,1986,1153.0,4.24,1140000,True,7.3
+27,The Road,Cormac McCarthy,Fiction,2006,287.0,3.99,940000,True,7.2
+28,Life of Pi,Yann Martel,Fiction,2001,460.0,3.94,1650000,True,7.9
+29,The Book Thief,Markus Zusak,Fiction,2005,552.0,4.39,2580000,True,7.5
+30,Divergent,Veronica Roth,YA,2011,487.0,4.14,3950000,True,6.6
+31,The Maze Runner,James Dashner,YA,2009,375.0,4.05,1540000,True,6.8
+32,Twilight,Stephenie Meyer,YA,2005,498.0,3.65,6500000,True,5.3
+33,The Girl on the Train,Paula Hawkins,Thriller,2015,336.0,3.96,2890000,True,6.5
+34,Big Little Lies,Liane Moriarty,Fiction,2014,,4.31,1180000,True,8.4
+35,Sharp Objects,Gillian Flynn,Thriller,2006,254.0,4.01,1080000,True,8.0
+36,The Handmaid's Tale,Margaret Atwood,Sci-Fi,1985,311.0,4.14,2150000,True,8.4
+37,Brave New World,Aldous Huxley,Sci-Fi,1932,268.0,3.99,1850000,True,6.0
+38,Fahrenheit 451,Ray Bradbury,Sci-Fi,1953,194.0,3.97,2450000,True,7.2
+39,The Catcher in the Rye,J.D. Salinger,Classic,1951,234.0,3.8,3550000,False,
+40,Lord of the Flies,William Golding,Classic,1954,224.0,3.69,2900000,True,6.9
+41,Animal Farm,George Orwell,Classic,1945,141.0,3.99,3950000,True,7.1
+42,The Giver,Lois Lowry,YA,1993,208.0,4.12,2480000,True,6.4
+43,The Outsiders,S.E. Hinton,YA,1967,192.0,4.12,1340000,True,7.1
+44,A Game of Thrones,George R.R. Martin,Fantasy,1996,835.0,4.44,2480000,True,9.2
+45,The Name of the Wind,Patrick Rothfuss,Fantasy,2007,662.0,4.52,960000,False,
+46,Mistborn: The Final Empire,Brandon Sanderson,Fantasy,2006,541.0,4.48,720000,False,
+47,The Way of Kings,Brandon Sanderson,Fantasy,2010,1007.0,4.66,530000,False,
+48,American Gods,Neil Gaiman,Fantasy,2001,635.0,4.11,950000,True,7.6
+49,Good Omens,Terry Pratchett,Fantasy,1990,491.0,4.25,760000,True,8.0
+50,Coraline,Neil Gaiman,Horror,2002,176.0,4.12,740000,True,7.7
+51,Dracula,Bram Stoker,Horror,1897,488.0,4.01,1320000,True,7.4
+52,Frankenstein,Mary Shelley,Horror,1818,260.0,3.87,1650000,True,7.8
+53,Rebecca,Daphne du Maurier,Thriller,1938,449.0,4.24,650000,True,8.1
+54,And Then There Were None,Agatha Christie,Thriller,1939,264.0,4.28,1380000,True,7.5
+55,Murder on the Orient Express,Agatha Christie,,1934,274.0,4.2,680000,True,7.3
+56,The Hound of the Baskervilles,Arthur Conan Doyle,Thriller,1902,256.0,4.13,360000,True,7.5
+57,The Kite Runner,Khaled Hosseini,Fiction,2003,371.0,4.34,3200000,True,7.6
+58,A Thousand Splendid Suns,Khaled Hosseini,Fiction,2007,372.0,4.44,1560000,False,
+59,All the Light We Cannot See,Anthony Doerr,Fiction,2014,531.0,4.31,1680000,True,7.5
+60,The Night Circus,Erin Morgenstern,Fantasy,2011,387.0,4.02,960000,False,
+61,Station Eleven,Emily St. John Mandel,Sci-Fi,2014,333.0,4.08,480000,True,7.6
+62,Dark Matter,Blake Crouch,Sci-Fi,2016,352.0,4.14,580000,True,7.7
+63,Recursion,Blake Crouch,Sci-Fi,2019,336.0,4.15,310000,False,
+64,Ready Player One,Ernest Cline,Sci-Fi,2011,374.0,4.23,1180000,True,7.4
+65,World War Z,Max Brooks,Horror,2006,342.0,4.02,540000,True,7.0
+66,The Perks of Being a Wallflower,Stephen Chbosky,YA,1999,213.0,4.23,1780000,True,7.9
+67,Looking for Alaska,John Green,YA,2005,,3.97,1520000,True,8.1
+68,Normal People,Sally Rooney,Fiction,2018,273.0,3.81,1450000,True,8.4
+69,The Song of Achilles,Madeline Miller,Fantasy,2011,378.0,4.33,1520000,False,
+70,Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,Fiction,2017,389.0,4.41,3100000,False,
+71,Daisy Jones & The Six,Taylor Jenkins Reid,Fiction,2019,355.0,4.22,1380000,True,8.1
+72,Verity,Colleen Hoover,Thriller,2018,336.0,4.31,2950000,False,
+73,It Ends with Us,Colleen Hoover,Fiction,2016,384.0,4.15,3650000,True,6.4
+74,"Thinking, Fast and Slow",Daniel Kahneman,Non-Fiction,2011,499.0,4.18,490000,False,
+75,Quiet,Susan Cain,Non-Fiction,2012,333.0,4.07,420000,False,
+76,The Subtle Art of Not Giving a F*ck,Mark Manson,Non-Fiction,2016,224.0,3.88,1120000,False,
+77,Becoming,Michelle Obama,Non-Fiction,2018,448.0,4.44,1140000,False,
+78,Born a Crime,Trevor Noah,Non-Fiction,2016,304.0,4.49,760000,False,
+79,Into the Wild,Jon Krakauer,Non-Fiction,1996,207.0,4.01,1120000,True,8.1
+80,In Cold Blood,Truman Capote,Non-Fiction,1965,343.0,4.08,680000,True,7.9
+81,The Immortal Life of Henrietta Lacks,Rebecca Skloot,Non-Fiction,2010,381.0,4.11,740000,True,7.1
+82,Moneyball,Michael Lewis,Non-Fiction,2003,317.0,4.28,185000,True,7.6
+83,The Big Short,Michael Lewis,Non-Fiction,2010,266.0,4.3,195000,True,7.8
+84,Hidden Figures,Margot Lee Shetterly,Non-Fiction,2016,349.0,4.01,125000,True,7.8
+85,Jurassic Park,Michael Crichton,Sci-Fi,1990,448.0,4.11,1020000,True,8.2
+86,The Stand,Stephen King,Horror,1978,1152.0,4.34,780000,True,7.1
+87,Misery,Stephen King,Horror,1987,310.0,4.22,740000,True,7.8
+88,Shawshank Redemption,Stephen King,Fiction,1982,107.0,4.48,240000,True,9.3
+89,The Green Mile,Stephen King,Fantasy,1996,,4.48,360000,True,8.6
+90,No Country for Old Men,Cormac McCarthy,Thriller,2005,309.0,4.16,245000,True,8.2
+91,Fight Club,Chuck Palahniuk,Fiction,1996,218.0,4.18,620000,True,8.8
+92,The Godfather,Mario Puzo,Thriller,1969,448.0,4.38,430000,True,9.2
+93,Jaws,Peter Benchley,Thriller,1974,278.0,4.03,145000,True,8.1
+94,The Silence of the Lambs,Thomas Harris,Thriller,1988,338.0,4.26,580000,True,8.6
+95,Forrest Gump,Winston Groom,Fiction,1986,228.0,3.82,135000,True,8.8
+96,The Princess Bride,William Goldman,Fantasy,1973,429.0,4.27,940000,True,8.0
+97,A Clockwork Orange,Anthony Burgess,Sci-Fi,1962,192.0,4.0,740000,True,8.2
+98,One Flew Over the Cuckoo's Nest,Ken Kesey,Classic,1962,325.0,4.2,760000,True,8.7
+99,Slaughterhouse-Five,Kurt Vonnegut,Sci-Fi,1969,275.0,4.09,1380000,True,6.8
+100,Catch-22,Joseph Heller,Classic,1961,453.0,3.99,860000,True,7.1
